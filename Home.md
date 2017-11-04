@@ -11,5 +11,7 @@ The base class of the [Canducci SqlKata Dapper](https://github.com/fulviocanducc
 This package follows the same trend in the generation of [SqlKata](https://www.nuget.org/packages/SqlKata/) that for the moment generates SQL for three types of database manager systems that are: **MySQL**, **Postgresql** and **SqlServer**.
 
 - [API](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/API)
+- [Demo](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/Demo)
 - [Installation](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/Installation)
 - [Operation](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/Operation)
+- [SqlKata SQL Builder](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/SqlKata-SQL-Builder)
