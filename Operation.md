@@ -2,20 +2,20 @@
 
 ### 1. Connection
 
-* MySql
+ ***1.1. MySql***
 
-        string strConnection = "Server=localhost;Database=testdb;Uid=root;Pwd=senha;SslMode=none";
-        MySqlConnection connection = new MySqlConnection(strConnection);
+    string strConnection = "Server=localhost;Database=testdb;Uid=root;Pwd=senha;SslMode=none";
+    MySqlConnection connection = new MySqlConnection(strConnection);
 
-* Postgres
+ ***1.2. Postgres***
    
-        string strConnection = "Server=127.0.0.1;Port=5432;Database=postgres;User Id=postgres;Password=senha;";    
-        NpgsqlConnection connection = new NpgsqlConnection(strConnection);
+    string strConnection = "Server=127.0.0.1;Port=5432;Database=postgres;User Id=postgres;Password=senha;";    
+    NpgsqlConnection connection = new NpgsqlConnection(strConnection);
 
-* SqlServer
+ ***1.3. SqlServer***
 
-        string strConnection = "Server=.\\SqlExpress;Database=Test;User Id=sa;Password=senha;";
-        SqlConnection connection = new SqlConnection(strConnection);
+    string strConnection = "Server=.\\SqlExpress;Database=Test;User Id=sa;Password=senha;";
+    SqlConnection connection = new SqlConnection(strConnection);
 
 ### 2. Table
 
@@ -47,7 +47,7 @@
         .SaveInsert<int>();
  
 
-<sup>Note: The `id` contains the value entered in the bank in the auto increment field.</sup>
+<sup>**Note**: **the `id` contains the value entered in the bank in the auto increment field.**</sup>
 
 ### 5. Update
 
