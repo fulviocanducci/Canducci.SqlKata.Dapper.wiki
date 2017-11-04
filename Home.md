@@ -9,3 +9,7 @@ The package was developed to execute _SQL_ commands in an interactive way, packa
 The base class of the [Canducci SqlKata Dapper](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper) generates the _SQL_ and then executes them with methods that relate and join the facility in writing SQL plus execution itself.
 
 This package follows the same trend in the generation of [SqlKata](https://www.nuget.org/packages/SqlKata/) that for the moment generates SQL for three types of database manager systems that are: **MySQL**, **Postgresql** and **SqlServer**.
+
+- [API](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/API)
+- [Installation](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/Installation)
+- [Operation](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper/wiki/Operation)
