@@ -4,7 +4,7 @@ There are two `namespace` that can be used one has all the `methods` of the [Mic
 
 **Using the `namespace` of the [Micro Orm Dapper](https://www.nuget.org/packages/Dapper/) `Builder()`:**
 
-    using Canducci.SqlKata.Dapper.Extensions.Builder
+    using Canducci.SqlKata.Dapper.Extensions.Builder;
     using Canducci.SqlKata.Dapper.SqlServer; // For SqlServer
 
 ***
@@ -62,7 +62,7 @@ There are two `namespace` that can be used one has all the `methods` of the [Mic
 
 **Using the `namespace` of the `SoftBuilder()`**
 
-     using Canducci.SqlKata.Dapper.Extensions.SoftBuilder
+     using Canducci.SqlKata.Dapper.Extensions.SoftBuilder;
      using Canducci.SqlKata.Dapper.SqlServer; // For SqlServer
 
 ***
