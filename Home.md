@@ -1,4 +1,4 @@
-### Canducci SqlKata Dapper
+## Canducci SqlKata Dapper
 
 [![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.svg?style=plastic&label=version)](https://www.nuget.org/packages/Canducci.SqlKata.Dapper/)
 [![NuGet](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.svg)](https://Canducci.SqlKata.Dapper)
