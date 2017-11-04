@@ -25,7 +25,7 @@
 ### 4. Insert
 
     var id = connection
-		.SoftBuild()
+        .SoftBuild()
         .From("Credit")
         .Insert(new Dictionary<string, object>
         {
