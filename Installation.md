@@ -2,16 +2,16 @@
 
 The Canducci SqlKata Dapper can be configured for 3 Database Management Systems.
 
-### MySql:
+#### MySql:
 
     PM> Install-Package Canducci.SqlKata.Dapper.MySql
     PM> Install-Package MySql.Data -Version 6.10.4
 
-### Postgresql:
+#### Postgresql:
 
     PM> Install-Package Canducci.SqlKata.Dapper.Postgres
     PM> Install-Package Npgsql
 
-### SQLServer:
+#### SQLServer:
 
     PM> Install-Package Canducci.SqlKata.Dapper.SqlServer
