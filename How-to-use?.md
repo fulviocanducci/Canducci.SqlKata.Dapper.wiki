@@ -62,6 +62,11 @@ There are two `namespace` that can be used one has all the `methods` of the [Mic
 
 **Using the `namespace` of the `SoftBuilder()`**
 
+     using Canducci.SqlKata.Dapper.Extensions.SoftBuilder
+     using Canducci.SqlKata.Dapper.SqlServer; // For SqlServer
+
+***
+
 	- T FindOne<T>
 	- async Task<T> FindOneAsync<T>
 	- int UniqueResultToInt
