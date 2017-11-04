@@ -2,7 +2,7 @@
 
 There are two `namespace` that can be used one has all the `methods` of the [Micro Orm Dapper](https://www.nuget.org/packages/Dapper/) and the other is a simpler `methods`.
 
-Using the `namespace` of the [Micro Orm Dapper](https://www.nuget.org/packages/Dapper/):
+**Using the `namespace` of the [Micro Orm Dapper](https://www.nuget.org/packages/Dapper/) `Builder()`:**
 
     using Canducci.SqlKata.Dapper.Extensions.Builder
     using Canducci.SqlKata.Dapper.SqlServer; // For SqlServer
@@ -58,3 +58,21 @@ Using the `namespace` of the [Micro Orm Dapper](https://www.nuget.org/packages/D
 	- T QuerySingleOrDefault<T>
 	- Task<dynamic> QuerySingleOrDefaultAsync
 	- Task<T> QuerySingleOrDefaultAsync<T>
+
+
+**Using the `namespace` of the `SoftBuilder()`**
+
+	- T FindOne<T>
+	- async Task<T> FindOneAsync<T>
+	- int UniqueResultToInt
+	- async Task<int> UniqueResultToIntAsync
+	- long UniqueResultToLong
+	- async Task<long> UniqueResultToLongAsync
+	- T UniqueResult<T>
+	- async Task<T> UniqueResultAsync<T>
+	- IEnumerable<T> List<T>
+	- async Task<IEnumerable<T>> ListAsync<T>
+	- bool SaveUpdate
+	- async Task<bool> SaveUpdateAsync
+	- bool SaveInsert
+	- async Task<bool> SaveInsertAsync
