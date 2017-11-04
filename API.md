@@ -1,4 +1,4 @@
-## How to use?
+## API
 
 There are two `namespace` that can be used one has all the `methods` of the [Micro Orm Dapper](https://www.nuget.org/packages/Dapper/) and the other is a simpler `methods`.
 
