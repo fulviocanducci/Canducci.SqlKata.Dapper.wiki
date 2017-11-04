@@ -4,18 +4,18 @@
 
  ***1.1. MySql***
 
-    string strConnection = "Server=localhost;Database=testdb;Uid=root;Pwd=senha;SslMode=none";
-    MySqlConnection connection = new MySqlConnection(strConnection);
+    string strconn = "Server=localhost;Database=testdb;Uid=root;Pwd=senha;SslMode=none";
+    MySqlConnection connection = new MySqlConnection(strconn);
 
  ***1.2. Postgres***
    
-    string strConnection = "Server=127.0.0.1;Port=5432;Database=postgres;User Id=postgres;Password=senha;";    
-    NpgsqlConnection connection = new NpgsqlConnection(strConnection);
+    string strconn = "Server=127.0.0.1;Port=5432;Database=postgres;User Id=postgres;Password=senha;";    
+    NpgsqlConnection connection = new NpgsqlConnection(strconn);
 
  ***1.3. SqlServer***
 
-    string strConnection = "Server=.\\SqlExpress;Database=Test;User Id=sa;Password=senha;";
-    SqlConnection connection = new SqlConnection(strConnection);
+    string strconn = "Server=.\\SqlExpress;Database=Test;User Id=sa;Password=senha;";
+    SqlConnection connection = new SqlConnection(strconn);
 
 ### 2. Table
 
