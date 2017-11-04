@@ -1,1 +1,0 @@
-[Docs SqlKata](https://sqlkata.com/docs)
