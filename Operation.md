@@ -39,11 +39,11 @@
     var id = connection
         .SoftBuild()
         .From("Credit")
-        .Insert(new Dictionary<string, object>
+        .AsInsert(new Dictionary<string, object>
         {
             ["Description"] = credit.Description,
             ["Created"] = credit.Created
-        })
+        }) // Insert( ... ) old version
         .SaveInsert<int>();
  
 
@@ -55,11 +55,11 @@
 		.SoftBuild()
 		.From("Credit")
 		.Where("Id", credit.Id)
-		.Update(new Dictionary<string, object>
+		.AsUpdate(new Dictionary<string, object>
 		{
 			["Description"] = credit.Description,
 			["Created"] = credit.Created
-		})
+		}) // Update( ... ) old version
 		.SaveUpdate();
 
 ### 6. Delete
@@ -68,7 +68,7 @@
 		.SoftBuild()
 		.From("Credit")
 		.Where("id", id)
-		.Delete()
+		.AsDelete() //Delete() old version
 		.SaveUpdate();
 
 ### 7. Find
